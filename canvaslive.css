@@ -424,3 +424,29 @@ details.fb-panel[open] summary {
     font-size: 13px;
     text-align: center;
 }
+
+/* ── Form submission feedback ──────────────────────────────────────────── */
+.fb-submit-error {
+    display: block;
+    color: #d32f2f;
+    font-size: 0.8rem;
+    margin-top: 4px;
+}
+.fb-field.fb-invalid > input,
+.fb-field.fb-invalid > textarea {
+    border-color: #d32f2f !important;
+    outline-color: #d32f2f !important;
+}
+.fb-submit-error-global {
+    color: #d32f2f;
+    font-size: 0.9rem;
+    padding: 6px 0;
+    margin-bottom: 8px;
+}
+.fb-success-message {
+    padding: 32px 24px;
+    text-align: center;
+    color: #2e7d32;
+    font-size: 1rem;
+    font-weight: 500;
+}
